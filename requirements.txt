@@ -1,0 +1,10 @@
+fastapi[standard]
+uvicorn[standard]
+ultralytics
+opencv-python-headless
+boto3
+sqlalchemy
+python-multipart
+websockets
+requests
+httpx

@@ -1,0 +1,75 @@
+.upload-widget {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  opacity: 0;
+}
+
+.widget-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.widget-subtitle {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.upload-area {
+  border: 2px dashed var(--surface-border);
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+.upload-area:hover {
+  border-color: var(--accent-cyan);
+  background: rgba(6, 182, 212, 0.05);
+}
+
+.file-input {
+  display: none;
+}
+
+.file-label {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem 2rem;
+  cursor: pointer;
+  color: var(--text-secondary);
+  gap: 1rem;
+}
+
+.upload-icon {
+  color: var(--accent-blue);
+  opacity: 0.8;
+  transition: transform 0.3s ease;
+}
+
+.upload-area:hover .upload-icon {
+  transform: translateY(-5px);
+  color: var(--accent-cyan);
+}
+
+.action-area {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.spin-icon {
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.error-text {
+  color: var(--severity-high);
+  font-size: 0.875rem;
+}
