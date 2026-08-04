@@ -66,6 +66,8 @@ This is a temporary README for project explanation and repository understanding.
 * folder-level documentation
 * deployment instructions
 
-## License
+##If you're on Windows CMD, you can run both in a single command using start
+start "Backend" cmd /k "uvicorn app.main:app --reload" && start "Frontend" cmd /k "streamlit run frontend/app.py"
+##if you're using PowerShell:
+Start-Process powershell -ArgumentList "uvicorn app.main:app --reload"; Start-Process powershell -ArgumentList "streamlit run frontend/app.py"
 
-Add a license here if required.
