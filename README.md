@@ -66,8 +66,21 @@ This is a temporary README for project explanation and repository understanding.
 * folder-level documentation
 * deployment instructions
 
-##If you're on Windows CMD, you can run both in a single command using start
-start "Backend" cmd /k "uvicorn app.main:app --reload" && start "Frontend" cmd /k "streamlit run frontend/app.py"
-##if you're using PowerShell:
-Start-Process powershell -ArgumentList "uvicorn app.main:app --reload"; Start-Process powershell -ArgumentList "streamlit run frontend/app.py"
+If you're using **VS Code**, open the integrated terminal and use one command with PowerShell background jobs:
+
+```powershell
+Start-Job { uvicorn app.main:app --reload }; streamlit run frontend/app.py
+```
+
+Or, if you're using **Git Bash** inside VS Code:
+
+```bash
+uvicorn app.main:app --reload & streamlit run frontend/app.py
+```
+
+Or, if you're using **Command Prompt (cmd)** in the VS Code terminal:
+
+```cmd
+start /B uvicorn app.main:app --reload & streamlit run frontend/app.py
+```
 
